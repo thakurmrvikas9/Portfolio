@@ -13,7 +13,7 @@ export default function Navbar() {
 
                 {/* Logo / Brand */}
                 <h1 className="text-xl font-bold text-white">
-                    <Link href="/"> MyApp</Link>
+                    <Link href="/"> Vikash Thakur</Link>
                 </h1>
 
                 {/* Navigation Links */}
@@ -54,8 +54,6 @@ export default function Navbar() {
                         <li>
                             <Link href="/" onClick={() => setIsOpen(false)}>Home</Link>
                         </li>
-
-                        <li><Link href="/about" onClick={() => setIsOpen(false)}>About</Link></li>
 
                         <li><Link href="/skills" onClick={() => setIsOpen(false)}>Skills</Link></li>
 

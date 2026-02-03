@@ -13,8 +13,8 @@ const Contact = () => {
 
         {/* Subtitle */}
         <p className="text-gray-600 text-xl mb-12">
-          Feel free to reach out to me through any of the platforms below.
-          I'm always open to collaboration and new opportunities!
+          Feel free to reach out to me through any of the platforms below. I'm
+          always open to collaboration and new opportunities!
         </p>
 
         {/* Contact Card */}
@@ -28,9 +28,7 @@ const Contact = () => {
                 Passionate Data Science and Frontend Developer
               </h3>
 
-              <p className="mt-1 text-sm text-gray-600">
-                By Vikash Thakur
-              </p>
+              <p className="mt-1 text-sm text-gray-600">By Vikash Thakur</p>
 
               {/* Image — mobile below name, desktop on right */}
               <div className="mt-4 flex justify-center md:hidden">
@@ -47,11 +45,11 @@ const Contact = () => {
                 I'm a CSE Student with a passion for
                 <strong> Data Science, Machine Learning </strong>
                 and
-                <strong> Frontend Development.</strong>
-                I enjoy working on <strong> real-world challenges</strong>,
-                creating efficient software solutions, and constantly improving my skills.
+                <strong> Frontend Development.</strong>I enjoy working on{" "}
+                <strong> real-world challenges</strong>, creating efficient
+                software solutions, and constantly improving my skills.
                 Currently a <strong> Frontend Developer Intern </strong> at
-                <strong> Dynamic Technosoft.</strong>
+                <strong> Dynamic Technosoft Pvt.Ltd.</strong>
               </p>
 
               <dl className="mt-6 flex gap-6 text-xs text-gray-500 justify-center md:justify-start">
@@ -61,7 +59,9 @@ const Contact = () => {
                 </div>
                 <div>
                   <dt className="font-medium">Experience</dt>
-                  <dd>Frontend Developer at Dynamic Technosoft</dd>
+                  <dd>
+                    Frontend Developer Intern at Dynamic Technosoft Pvt.Ltd.
+                  </dd>
                 </div>
               </dl>
             </div>

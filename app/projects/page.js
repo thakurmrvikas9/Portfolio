@@ -9,7 +9,7 @@ export default function Cards() {
         "The project aims to develop an automated diabetic retinopathy screening system by detecting microaneurysms in fundus images. Microaneurysms are early signs of the disease, and their count helps assess severity, enabling timely treatment to reduce the risk of blindness.",
       repoLink:
         "https://github.com/thakurmrvikas9/Diabetic-Retinopathy-Classification",
-      liveLink: "https://authflow.vercel.app",
+      liveLink: "",
     },
     {
       image: "/Fake.png",
@@ -18,7 +18,7 @@ export default function Cards() {
         "The Fake Product Review Detection System is a machine learning-powered web application designed to analyze and detect fake reviews on eCommerce platforms. It helps users identify whether a product has genuine or manipulated reviews by leveraging Natural Language Processing (NLP) and supervised learning models.",
       repoLink:
         "https://github.com/thakurmrvikas9/Fake-Product-Detection-System",
-      liveLink: "https://example.com",
+      liveLink: "",
     },
     {
       image: "/skin.png",
@@ -27,7 +27,7 @@ export default function Cards() {
         "Built an AI skin disease classification with VGG19, hitting 86.8% accuracy across 9 conditions with real-time confidence scores. Developed a full-stack React (TypeScript) +  Flask app for secure, interactive medical analysis. Delivered a privacy-first solution, processing images locally and showcasing TensorFlow, Python, and modern web skills.",
       repoLink:
         "https://github.com/thakurmrvikas9/AI-Skin-Disease-Classification.git",
-      liveLink: "https://example.com",
+      liveLink: "",
     },
     {
       image: "/library.png",
@@ -35,7 +35,7 @@ export default function Cards() {
       description:
         "Welcome to the Life Changer Library! This is a fully responsive library website designed to offer an  range of books and resources to users. The site is live and accessible to everyone",
       repoLink: "https://github.com/thakurmrvikas9/Life-Changer-Library.git",
-      liveLink: "https://example.com",
+      liveLink: "",
     },
   ];
   return (

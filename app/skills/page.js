@@ -1,6 +1,23 @@
 "use client";
-import { FaReact, FaPython, FaDatabase, FaJs, FaLinux, FaHtml5, FaCss3Alt } from "react-icons/fa";
-import { SiNextdotjs, SiTailwindcss, SiTensorflow, SiVite, SiTableau, SiPandas, SiNumpy, SiScikitlearn } from "react-icons/si";
+import {
+  FaReact,
+  FaPython,
+  FaDatabase,
+  FaJs,
+  FaLinux,
+  FaHtml5,
+  FaCss3Alt,
+} from "react-icons/fa";
+import {
+  SiNextdotjs,
+  SiTailwindcss,
+  SiTensorflow,
+  SiVite,
+  SiTableau,
+  SiPandas,
+  SiNumpy,
+  SiScikitlearn,
+} from "react-icons/si";
 import { MdOutlinePsychology } from "react-icons/md"; // soft skill icon
 
 // Skills categorized
@@ -33,7 +50,8 @@ const technicalSkills = [
   {
     icon: <FaHtml5 className="text-orange-600 w-16 h-16 mx-auto mb-4" />,
     title: "HTML",
-    description: "Markup language for structuring web content and building web pages.",
+    description:
+      "Markup language for structuring web content and building web pages.",
   },
   {
     icon: <FaCss3Alt className="text-blue-500 w-16 h-16 mx-auto mb-4" />,
@@ -43,7 +61,8 @@ const technicalSkills = [
   {
     icon: <SiTensorflow className="text-orange-500 w-16 h-16 mx-auto mb-4" />,
     title: "TensorFlow",
-    description: "Developing intelligent models using Python and ML frameworks.",
+    description:
+      "Developing intelligent models using Python and ML frameworks.",
   },
   {
     icon: <FaJs className="text-yellow-400 w-16 h-16 mx-auto mb-4" />,
@@ -53,7 +72,7 @@ const technicalSkills = [
 ];
 
 const tools = [
-    {
+  {
     icon: <SiPandas className="text-blue-500 w-16 h-16 mx-auto mb-4" />,
     title: "Pandas",
     description: "Data manipulation and analysis using DataFrames.",
@@ -87,17 +106,23 @@ const tools = [
 
 const softSkills = [
   {
-    icon: <MdOutlinePsychology className="text-purple-600 w-16 h-16 mx-auto mb-4" />,
+    icon: (
+      <MdOutlinePsychology className="text-purple-600 w-16 h-16 mx-auto mb-4" />
+    ),
     title: "Problem Solving",
     description: "Analyzing challenges and finding effective solutions.",
   },
   {
-    icon: <MdOutlinePsychology className="text-green-500 w-16 h-16 mx-auto mb-4" />,
+    icon: (
+      <MdOutlinePsychology className="text-green-500 w-16 h-16 mx-auto mb-4" />
+    ),
     title: "Communication",
     description: "Conveying ideas clearly and collaborating effectively.",
   },
   {
-    icon: <MdOutlinePsychology className="text-red-400 w-16 h-16 mx-auto mb-4" />,
+    icon: (
+      <MdOutlinePsychology className="text-red-400 w-16 h-16 mx-auto mb-4" />
+    ),
     title: "Adaptability",
     description: "Quickly adjusting to new technologies and environments.",
   },
@@ -117,29 +142,29 @@ const Skills = () => {
     ));
 
   return (
-    <section className="py-16 bg-gray-100">
-      <div className="max-w-6xl mx-auto px-6 text-center">
+    <section className="py-16 bg-gray-100  w-full overflow-x-hidden">
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h1 className="text-4xl font-bold mb-4">My Skills & Expertise</h1>
-        <p className="text-gray-600 text-xl mb-12">
-          I am learning Frontend, Data Science, and essential tools. 
-          Here are the technologies, tools, and soft skills I work with.
+        <p className="text-gray-600 text-lg sm:text-xl mb-12">
+          I am learning Frontend, Data Science, and essential tools. Here are
+          the technologies, tools, and soft skills I work with.
         </p>
 
         {/* Technical Skills */}
         <h2 className="text-2xl font-semibold mb-8">Technical Skills</h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 mb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 mb-16">
           {renderSkills(technicalSkills)}
         </div>
 
         {/* Tools */}
         <h2 className="text-2xl font-semibold mb-8">Technologies & Tools</h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 mb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 mb-16">
           {renderSkills(tools)}
         </div>
 
         {/* Soft Skills */}
         <h2 className="text-2xl font-semibold mb-8">Soft Skills</h2>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
           {renderSkills(softSkills)}
         </div>
       </div>

@@ -7,6 +7,7 @@ const Card = ({
   repoLink,
   liveLink,
 }) => {
+  const isLiveDisabled = !liveLink;
   return (
     <div className="w-[336px] h-[356px] bg-white rounded-xl shadow-md hover:shadow-lg hover:scale-105 transition flex flex-col overflow-hidden">
 
@@ -40,9 +41,14 @@ const Card = ({
           </a>
 
           <a
-            href={liveLink}
+            href={isLiveDisabled ? undefined : liveLink}
             target="_blank"
-            className="flex-1 text-center py-2 text-sm rounded-md bg-green-400 text-white hover:bg-green-500 transition"
+            onClick={(e) => isLiveDisabled && e.preventDefault()}
+            className={`flex-1 text-center py-2 text-sm rounded-md transition
+              ${isLiveDisabled
+                ? "bg-gray-300 text-gray-500 cursor-not-allowed pointer-events-none"
+                : "bg-green-400 text-white hover:bg-green-500"
+              }`}
           >
             View Live
           </a>
